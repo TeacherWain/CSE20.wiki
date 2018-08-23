@@ -1,0 +1,3 @@
+Welcome to the CSE20 wiki!
+
+Computer Science 20 students extend their understanding of software development by learning how to layer modular programming approaches over structured programming techniques to improve the efficiency and robustness of algorithms and programs.They also are introduced to derived data types to provide them with data structures suitable for more demanding problems. Students will also extend their knowledge of object-oriented programming (OOP). Students will continue to add to their understanding of robotics programming by employing procedural programming techniques and fundamental data structures to create programs that display greater agency and autonomy. 
